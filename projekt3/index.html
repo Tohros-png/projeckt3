@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="Vokabluary trainer " content="width=device-width, initial-scale=1.0">
+   
+   
+    <link rel="stylesheet" href="material.min.css">
+   <script src="material.min.js"></script>
+   
+   
+   
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  
+
+    <link rel="manifest" href="manifest (1).json">
+
+    <script src="script.js"></script>
+    
+</head>
+
+<body onload="nextVocabulary();">
+    <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
+        <header class="mdl-layout__header">
+            <div class="mdl-layout__header-row">
+                <!-- Title -->
+                <span class="mdl-layout-title">Vokabluary Test</span>
+                <!-- Add spacer, to align navigation to the right -->
+                <div class="mdl-layout-spacer"></div>
+                <!-- Navigation. We hide it in small screens. -->
+               
+                    <a class="mdl-navigation__link" href="add.html">Vokabeln hinzufügen </a>
+                    <a class="mdl-navigation__link" href="index.html"><u>Vokabel Test</u></a>
+                    <a class="mdl-navigation__link" href="School.HTML">Practice mode</a>
+
+                </nav>
+            </div>
+        </header>
+        <div class="mdl-layout__drawer">
+            <span class="mdl-layout-title">Vokabel Trainer</span>
+            <nav class="mdl-navigation">
+                <a class="mdl-navigation__link" href="index.html">Vokabel Test</a>
+                <a class="mdl-navigation__link" href="add.html">hinzufügen</a>
+                <a class="mdl-navigation__link" href="School.HTML">Practice mode</a>
+
+
+
+            </nav>
+        </div>
+        <main class="mdl-layout__content">
+            <div class="page-content">
+
+            
+               
+
+               <h4> What means </h4>
+                 <br>
+                <h2 id="word"></h2>
+
+                <form onsubmit="compare(); return false;">
+                    <div class="mdl-textfield mdl-js-textfield mdl-textfield--floating-label">
+                        <input  required class="mdl-textfield__input" type="text" id="germanText">
+                        <label class="mdl-textfield__label" for="germanText">German...</label>
+                    </div>
+                    
+
+
+                    <button class="mdl-button mdl-js-button mdl-button--raised mdl-js-ripple-effect mdl-button--accent">
+                       Vergleichen
+                    </button>
+                
+
+                <h2 id="text"></h2>
+                 </form>
+            </div>
+
+        </main>
+    </div>
+
+
+
+
+      <!-- Material Design Lite JS -->
+ 
+</html>
